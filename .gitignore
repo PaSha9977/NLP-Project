@@ -1,0 +1,14 @@
+# Raw downloads (downloaded again by option 1 of main.py)
+data/raw/
+
+# Archives
+*.rar
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Not part of the source code
+*.pptx
+.claude/
